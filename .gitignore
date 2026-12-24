@@ -1,0 +1,7 @@
+dist/
+*.zip
+*.exe
+*.h4r
+*.h4c
+*.dll
+*.sav
